@@ -1,0 +1,33 @@
+
+html{
+    background-color: #F4EBDD ;
+    color: #722F37;
+}
+
+.navbar{
+    background-color: #F4EBDD !important;
+    
+
+}
+.navbar-brand{
+    color: #722F37 !important;
+}
+
+.logo{
+    display: flex;
+    flex-direction: column;
+    line-height: 1;
+}
+.logo-titre {
+    font-family: 'Playfair Display', serif;
+    font-size: 26px;
+}
+.logo-soustitre{
+    font-size: 16px;
+    font-weight: 300;
+    color: black;
+}
+body{
+    font-family: 'Lato', sans-serif;
+    
+}
