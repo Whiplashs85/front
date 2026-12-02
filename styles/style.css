@@ -1,15 +1,15 @@
 
 html{
-    background-color: #F4EBDD ;
+    
     color: #722F37;
 }
 
-.navbar{
+.navbar, footer, .card-body{
     background-color: #F4EBDD !important;
     
 
 }
-.navbar-brand{
+.navbar-brand, footer, .card-title{
     color: #722F37 !important;
 }
 
@@ -29,5 +29,62 @@ html{
 }
 body{
     font-family: 'Lato', sans-serif;
+    background-color: #F4EBDD ;
     
+}
+
+.card-footer{
+    padding: 10px 10px;
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    border-radius: 9px !important;
+}
+h5{
+    font-weight: 350;
+}
+h4{
+    font-family: 'Playfair Display', serif;
+    color: #722F37;
+}
+footer{
+    display: flex;
+    flex-direction: column;
+    padding: 8px 7px;
+    gap: 27px;
+}
+
+.boutonSombre{
+    background-color: #722F37;
+    color: white;
+}
+.fondClairTexteNoir{
+    background-color: #F4EBDD;
+    color: black;
+}
+.boutonSombre:hover{
+    background-color: rgb(89, 37, 44);
+    color: white;
+}
+
+.microTitre{
+    font-weight: 600;
+    font-size: 21px;
+}
+.microTitre2{
+    font-weight: 550;
+    font-size: 17px;
+}
+.fondRouge{
+    background-color: #722F37 !important;
+    color: #F4EBDD;
+}
+
+.titreCreme{
+    color: #F4EBDD;
+}
+.trait{
+    display: flex;
+    height: 1px;
+    background-color: #C5A46D;
 }
